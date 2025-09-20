@@ -7250,6 +7250,26 @@
     "destination_host": "wiki.gg"
   },
   {
+    "id": "en-nixos",
+    "origins_label": "NixOS Wiki",
+    "origins": [
+      {
+        "origin": "NixOS Wiki",
+        "origin_base_url": "nixos.wiki",
+        "origin_content_path": "/wiki/",
+        "origin_main_page": "Main_Page"
+      }
+    ],
+    "destination": "NixOS Wiki",
+    "destination_base_url": "wiki.nixos.org",
+    "destination_platform": "mediawiki",
+    "destination_main_page": "NixOS_Wiki",
+    "destination_search_path": "/w/index.php",
+    "destination_content_path": "/wiki/",
+    "destination_host": "nixos.org",
+    "tags": ["official"]
+  },
+  {
     "id": "en-noita",
     "origins_label": "Noita Fandom Wiki",
     "origins": [

@@ -5,6 +5,7 @@
 // @description  Redirects you from corporate wiki farms to independent wikis
 // @match        *://*.fandom.com/*
 // @match        *://*.neoseeker.com/*
+// @match        *://*.nixos.wiki/*
 // @match        *://*.wiki.fextralife.com/*
 // @grant        GM.setValue
 // @grant        GM.getValue
@@ -7233,6 +7234,20 @@
       "destination_base_url": "nitrome.wiki.gg",
       "destination_main_page": "The_Nitrome_Wiki",
       "origin_main_page": "Nitrome_Wiki"
+    }
+  },
+  "nixos.wiki": {
+    "base": {
+      "destination_platform": "mediawiki",
+      "destination_search_path": "/w/index.php",
+      "destination_content_path": "/wiki/",
+      "origin_content_path": "/wiki/"
+    },
+    "variants": {},
+    "default": {
+      "destination_base_url": "wiki.nixos.org",
+      "destination_main_page": "NixOS_Wiki",
+      "origin_main_page": "Main_Page"
     }
   },
   "noita.fandom.com": {
